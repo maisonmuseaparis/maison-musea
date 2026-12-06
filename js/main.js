@@ -4,7 +4,9 @@
 var CONFIG = {
   // Numéro WhatsApp au format international, sans + ni espaces. Exemple : "33612345678".
   // Tant qu'il est vide, le formulaire affiche le message à copier au lieu d'ouvrir WhatsApp.
-  whatsapp: "33620402345"
+  whatsapp: "33620402345",
+  // Adresse ouverte à l'envoi du formulaire : la conversation Instagram de Maison Muséa.
+  instagram: "https://ig.me/m/maisonmuseaparis"
 };
 
 /* ---------- GALERIE : filtre par style ---------- */
@@ -104,12 +106,21 @@ var CONFIG = {
     texte.textContent = message;
     resultat.hidden = false;
 
-    if (CONFIG.whatsapp) {
-      titre.textContent = "WhatsApp s'ouvre avec votre demande. S'il ne s'ouvre pas, copiez le message ci-dessous.";
-      window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(message), "_blank", "noopener");
-    } else {
-      titre.textContent = "Votre demande est prête. Copiez ce message et envoyez-le sur WhatsApp ou Instagram (maisonmuseaparis).";
-    }
+    var ouvrir = function () { window.open(CONFIG.instagram, "_blank", "noopener"); };
+    var copie = navigator.clipboard && navigator.clipboard.writeText
+      ? navigator.clipboard.writeText(message)
+      : Promise.reject();
+    copie.then(function () {
+      titre.textContent = "Votre message est copié. Instagram s'ouvre : collez-le dans la conversation avec maisonmuseaparis, puis envoyez-le.";
+      copier.textContent = "Message copié";
+    }, function () {
+      titre.textContent = "Copiez le message ci-dessous, puis collez-le dans la conversation Instagram avec maisonmuseaparis.";
+    });
+    ouvrir();
+  });
+
+  document.getElementById("rdv-instagram").addEventListener("click", function () {
+    window.open(CONFIG.instagram, "_blank", "noopener");
   });
 
   copier.addEventListener("click", function () {
