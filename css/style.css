@@ -262,3 +262,5 @@ img.about-photo { width: 300px; height: auto; min-height: 0; aspect-ratio: 4 / 5
 
 /* Étoiles des avis */
 .stars { color: var(--gold); letter-spacing: 0.15em; font-size: 18px; line-height: 1; }
+
+.nowrap { white-space: nowrap; }
