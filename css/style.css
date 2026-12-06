@@ -245,3 +245,17 @@ img.about-photo { width: 300px; height: auto; min-height: 0; aspect-ratio: 4 / 5
   html { scroll-behavior: auto; }
   .nail { transition: none; }
 }
+
+/* Titre principal de l'accueil */
+.h1-eyebrow { display: block; margin-bottom: 22px; }
+.h1-slogan { display: block; }
+
+/* Pages de prestations */
+.breadcrumb { font-size: 14px; color: var(--muted); padding-top: 4px; }
+.breadcrumb a { color: var(--muted); }
+.section-top-s { padding-top: clamp(20px, 4vw, 48px); padding-bottom: clamp(48px, 7vw, 92px); }
+.h1-page { font-size: clamp(42px, 6.4vw, 84px); line-height: 1; }
+.ticks { display: flex; flex-direction: column; gap: 10px; }
+.ticks li { padding-left: 22px; position: relative; color: var(--body); }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 10px; height: 1px; background: var(--accent); }
+.prest-links { font-size: 15px; line-height: 1.8; }
