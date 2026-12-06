@@ -264,3 +264,6 @@ img.about-photo { width: 300px; height: auto; min-height: 0; aspect-ratio: 4 / 5
 .stars { color: var(--gold); letter-spacing: 0.15em; font-size: 18px; line-height: 1; }
 
 .nowrap { white-space: nowrap; }
+
+.chips-group { font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-top: 18px; }
+.chips-group + .chips { margin-top: 10px; }
