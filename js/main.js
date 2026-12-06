@@ -2,9 +2,6 @@
 
 /* ---------- RÉGLAGES ---------- */
 var CONFIG = {
-  // Numéro WhatsApp au format international, sans + ni espaces. Exemple : "33612345678".
-  // Tant qu'il est vide, le formulaire affiche le message à copier au lieu d'ouvrir WhatsApp.
-  whatsapp: "33620402345",
   // Adresse ouverte à l'envoi du formulaire : la conversation Instagram de Maison Muséa.
   instagram: "https://ig.me/m/maisonmuseaparis"
 };

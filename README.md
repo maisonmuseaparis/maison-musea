@@ -8,7 +8,7 @@ Site vitrine en fichiers simples : aucune installation, aucune base de données.
 |---|---|
 | `index.html` | Tout le contenu du site : textes, tarifs, galerie, questions |
 | `css/style.css` | Apparence. Les couleurs se changent dans le bloc `:root` en haut du fichier |
-| `js/main.js` | Filtre de la galerie, sélecteur de forme, formulaire. Le numéro WhatsApp se règle en haut du fichier |
+| `js/main.js` | Filtre de la galerie, sélecteur de forme, formulaire. L'adresse Instagram du formulaire se règle en haut du fichier |
 | `images/` | Photos du site |
 | `mentions-legales.html` | Mentions légales, à compléter |
 
@@ -24,7 +24,7 @@ prénom et parcours, diplôme, prix, téléphone, Instagram, horaires, offres, a
   remplacer `<div class="placeholder shot ...">[Votre photo]</div>` par
   `<img src="images/nom.jpg" alt="description de la pose">`.
   L'attribut `data-cat` du bloc `<figure>` (`nude`, `french`, `couleur`, `nail-art`) décide du filtre.
-- **Activer WhatsApp** : dans `js/main.js`, renseigner `whatsapp: "33612345678"`.
+- **Changer le compte Instagram du formulaire** : dans `js/main.js`, modifier `instagram: "https://ig.me/m/maisonmuseaparis"`.
 
 ## Mise en ligne avec GitHub Pages
 
