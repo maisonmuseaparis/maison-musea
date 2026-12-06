@@ -259,3 +259,6 @@ img.about-photo { width: 300px; height: auto; min-height: 0; aspect-ratio: 4 / 5
 .ticks li { padding-left: 22px; position: relative; color: var(--body); }
 .ticks li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 10px; height: 1px; background: var(--accent); }
 .prest-links { font-size: 15px; line-height: 1.8; }
+
+/* Étoiles des avis */
+.stars { color: var(--gold); letter-spacing: 0.15em; font-size: 18px; line-height: 1; }
