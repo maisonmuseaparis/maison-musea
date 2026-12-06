@@ -2,6 +2,8 @@
 
 /* ---------- RÉGLAGES ---------- */
 var CONFIG = {
+  // Numéro WhatsApp au format international, sans + ni espaces.
+  whatsapp: "33620402345",
   // Adresse ouverte à l'envoi du formulaire : la conversation Instagram de Maison Muséa.
   instagram: "https://ig.me/m/maisonmuseaparis"
 };
@@ -103,7 +105,12 @@ var CONFIG = {
     texte.textContent = message;
     resultat.hidden = false;
 
-    var ouvrir = function () { window.open(CONFIG.instagram, "_blank", "noopener"); };
+    var canal = (event.submitter && event.submitter.value) || "whatsapp";
+    if (canal === "whatsapp") {
+      titre.textContent = "WhatsApp s'ouvre avec votre demande. S'il ne s'ouvre pas, copiez le message ci-dessous.";
+      window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+      return;
+    }
     var copie = navigator.clipboard && navigator.clipboard.writeText
       ? navigator.clipboard.writeText(message)
       : Promise.reject();
@@ -113,7 +120,7 @@ var CONFIG = {
     }, function () {
       titre.textContent = "Copiez le message ci-dessous, puis collez-le dans la conversation Instagram avec maisonmuseaparis.";
     });
-    ouvrir();
+    window.open(CONFIG.instagram, "_blank", "noopener");
   });
 
   document.getElementById("rdv-instagram").addEventListener("click", function () {

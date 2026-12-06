@@ -307,7 +307,7 @@
     </details>
     <details>
       <summary>Puis-je annuler ou déplacer un créneau ?</summary>
-      <p>Oui. Merci de me prévenir au moins 24 heures à l'avance, sur Instagram, pour que le créneau puisse être proposé à une autre cliente.</p>
+      <p>Oui. Merci de me prévenir au moins 24 heures à l'avance, par WhatsApp ou sur Instagram, pour que le créneau puisse être proposé à une autre cliente.</p>
     </details>
     <details>
       <summary>Quels moyens de paiement acceptez-vous ?</summary>
@@ -321,8 +321,9 @@
   <div class="wrap section-big split">
     <div class="split-side stack-m">
       <h2 class="h2-big">Prenez <em>rendez-vous</em></h2>
-      <p class="soft measure-s">Remplissez le formulaire : votre demande est préparée pour être envoyée sur Instagram. Je vous réponds dans la journée pour confirmer le créneau.</p>
+      <p class="soft measure-s">Remplissez le formulaire, puis envoyez votre demande sur WhatsApp ou sur Instagram. Je vous réponds dans la journée pour confirmer le créneau.</p>
       <dl class="contact">
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/33620402345" target="_blank" rel="noopener">maisonmuseaparis</a></dd></div>
         <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/maisonmuseaparis/" target="_blank" rel="noopener">@maisonmuseaparis</a></dd></div>
         <div><dt>Horaires</dt><dd>Du lundi au samedi, de 9 h à 19 h</dd></div>
       </dl>
@@ -366,7 +367,7 @@
         <textarea id="rdv-message" name="message" rows="4"></textarea>
       </div>
       <p class="form-error" id="rdv-erreur" role="alert" hidden></p>
-      <button type="submit" class="btn btn-light">Envoyer ma demande sur Instagram</button>
+      <div class="actions"><button type="submit" name="canal" value="whatsapp" class="btn btn-light">Envoyer sur WhatsApp</button><button type="submit" name="canal" value="instagram" class="btn btn-ghost">Envoyer sur Instagram</button></div>
       <div class="form-result" id="rdv-resultat" hidden>
         <p id="rdv-resultat-titre"></p>
         <pre id="rdv-resultat-texte"></pre>
@@ -390,6 +391,6 @@
 
 <a class="cta-bar" href="#reserver">Réserver un rendez-vous</a>
 
-<script src="js/main.js?v=20261206b"></script>
+<script src="js/main.js?v=20261206c"></script>
 </body>
 </html>

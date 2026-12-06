@@ -8,7 +8,7 @@ Site vitrine en fichiers simples : aucune installation, aucune base de données.
 |---|---|
 | `index.html` | Tout le contenu du site : textes, tarifs, galerie, questions |
 | `css/style.css` | Apparence. Les couleurs se changent dans le bloc `:root` en haut du fichier |
-| `js/main.js` | Filtre de la galerie, sélecteur de forme, formulaire. L'adresse Instagram du formulaire se règle en haut du fichier |
+| `js/main.js` | Filtre de la galerie, sélecteur de forme, formulaire. Le numéro WhatsApp et l'adresse Instagram du formulaire se règlent en haut du fichier |
 | `images/` | Photos du site |
 | `mentions-legales.html` | Mentions légales, à compléter |
 
